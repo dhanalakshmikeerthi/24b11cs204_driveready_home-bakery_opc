@@ -54,10 +54,3 @@ Basic Response
 
 CareerCrew can identify the type of career request made by a student and route it to the appropriate future agent.
 
-## Status
-
-✅ Day 1 Completed
-
-## Next Step
-
-**Day 2:** Build CareerCrew tools for skill extraction, skill-gap analysis, job matching, and application tracking.
