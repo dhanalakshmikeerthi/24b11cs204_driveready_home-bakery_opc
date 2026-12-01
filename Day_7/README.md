@@ -1,4 +1,4 @@
-# Day 7–9: Approval Workflow
+# Day 7: Approval Workflow
 
 ## Overview
 
