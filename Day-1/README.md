@@ -1,56 +1,52 @@
-# CareerCrew AI — Day 1
+# Day 1 – Understanding AI Context, Learning, Hallucination and RAG
 
-## Task 1: CareerCrew Foundation
+## Overview
 
-CareerCrew AI is an AI-powered virtual placement team designed to help students with career-related activities such as job matching, interview preparation, skill analysis, and application tracking.
+Today we learned the basic concepts behind how AI language models process information and generate responses.
 
-## Day 1 Objective
+## What We Learned
 
-The objective of Day 1 is to build the basic foundation of CareerCrew using Gemini and structured output.
+### Context Window
 
-## What I Built
+A context window is the amount of information an AI model can process during a single call.
 
-- Connected Google Gemini with Python
-- Created a system prompt for CareerCrew
-- Created a structured CareerCrew state
-- Used Pydantic for structured output
-- Built an intent classifier
-- Classified student requests into different categories
-- Created a basic response and routing system
+It can contain the system instructions, conversation history, user input, provided documents, and the generated response.
 
-## Intent Categories
+All this information must fit within the available context window.
 
-| Intent | Purpose |
-|---|---|
-| `profile` | Resume and skill analysis |
-| `job_match` | Job matching and skill gap |
-| `interview` | Interview preparation |
-| `application` | Application tracking |
-| `general` | General career questions |
+### Self-Supervised Learning
 
-## Day 1 Workflow
+We learned that language models can learn using self-supervised learning.
 
-```text
-Student Message
-       ↓
-Gemini LLM
-       ↓
-Intent Classifier
-       ↓
-CareerCrew Intent
-       ↓
-Basic Response
-```
+The model learns patterns from large amounts of text by predicting missing or next parts of the text.
 
-## Technologies Used
+This helps the model learn language structure, grammar, relationships between words, and common patterns.
 
-- Python
-- Google Gemini
-- LangChain
-- Pydantic
-- Google Colab
+### Hallucination
 
-## Output
+Hallucination occurs when an AI model produces information that sounds correct or confident but is incorrect or unsupported.
 
-CareerCrew can identify the type of career request made by a student and route it to the appropriate future agent.
+The model generates likely and meaningful text, but it does not automatically verify that every statement is true.
 
+### Context and Accuracy
+
+Providing relevant and reliable information to the model at question time can help it generate more grounded responses.
+
+### Retrieval-Augmented Generation (RAG)
+
+RAG stands for Retrieval-Augmented Generation.
+
+It retrieves relevant information and provides it to the AI model as context before generating a response.
+
+RAG can help improve the relevance and reliability of responses and reduce hallucination.
+
+RAG does not retrain the AI model. It provides additional information during the answering process.
+
+## Key Takeaways
+
+- AI models have a limited context window.
+- Self-supervised learning helps models learn from large amounts of text.
+- AI models can sometimes produce hallucinated information.
+- Relevant context can help improve AI responses.
+- RAG connects AI models with external information.
+- RAG provides information at question time instead of retraining the model.
